@@ -17,4 +17,4 @@
 - Netflix-GPT
     - Search Bar
     - Movie Suggestions
-# Netflix-Gpt
+
